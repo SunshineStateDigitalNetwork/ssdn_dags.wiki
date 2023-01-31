@@ -20,6 +20,6 @@ manatus configs to harvest, map, and enhance partner data.
 
 All configuration is managed through the 
 [`ssdn_manatus_configs`](https://github.com/SunshineStateDigitalNetwork/ssdn_manatus_configs)
-repository. See the page on [updating configs](https://example.org) for instructions on
+repository. See the page on [[updating configs|Manatus-configs]] for instructions on
 managing and charging partner harvests.
 
