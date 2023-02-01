@@ -44,7 +44,7 @@ options are encoded here for manatus.
 [ssdn_manatus_maps](https://github.com/SunshineStateDitalNetwork/ssdn_manatus_maps) is the repository
 holding the maps used by manatus for data transformation.
 
-### [[SSDN DAGS|DAGs_main]]
+### [[SSDN DAGS|DAGs-main]]
 [ssdn_dags](https://github.com/SunshineStateDigitalNetwork/ssdn_dags) contains the information
 Airflow needs to instantiate and control the data harvest and transform tasks.
 
