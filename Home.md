@@ -1,15 +1,35 @@
-# SSDN Metadata Harvesting
+# SSDN Metadata Harvester
+
+## Components
 
 The Sunshine State Digital Network harvester is composed of two tools:
 
 * [manatus](https://github.com/SunshineStateDigitalNetwork/manatus) - a configurable data harvesting client
 * [Apache Airflow](https://airflow.apache.org) - an open-source ETL application
 
-manatus performs both the harvesting and transformation data.
+manatus performs both the harvesting and transformation data. Airflow schedules and 
+monitors the individial tasks. Here is a visual overview of all of the pieces:
 
-Airflow schedules and monitors the individial tasks.
+![2022_harvest_infrastructure_diagram](https://user-images.githubusercontent.com/10052068/216139238-aeaef2e2-6d4a-441f-94ec-8ac8489ef6b9.png)
 
-## Components
+Airflow organizes data pipelines into documents called DAGs. DAGs are python files 
+containing instructions for individual tasks. Tasks can be anything from python functions
+to bash shell commands. Additionally, the DAG ties the tasks together using logic that 
+defines upstream and downstream tasks, dependancies, and instructions for handling failed
+tasks.
+
+DAGs can be scheduled to run automatically at specific time-frames, or they can be 
+triggered mantually from the Airflow dashboard.
+
+Manatus is a metadata harvester written in python. Harvests and transforms are
+controlled through configuration files or the command line. Manatus supports multiple 
+metadata formats and custom partner metadata mapping.
+
+See the [manatus documentation](https://manatus.readthedocs.io/)
+for instructions on initial set up and running.
+
+
+## Related Repositories
 
 ### [[mantus_configs|configs]]
 [ssdn_manatus_configs](https://github.com/SunshineStateDigitalNetwork/ssdn_manatus_configs) store
