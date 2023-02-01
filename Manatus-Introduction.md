@@ -9,7 +9,13 @@ Data harvests and transforms are handled by two related repositories:
 * [ssdn_manatus_configs]()
 * [ssdn_manatus_maps]()
 
-## Configs
+## [[Configs|Manatus-configs]]
 
 
-## Maps
+## [[Maps|Manatus-maps]]
+
+
+## [[Adding a new partner|New-Partners]]
+
+
+## [[Interpreting manatus error logs|Manatus-logs]]

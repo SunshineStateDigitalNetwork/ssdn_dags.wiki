@@ -4,8 +4,10 @@ Airflow is an open-source Extract, Transform, and Load application supported by 
 Foundation. SSDN uses Airflow to schedule, launch, and monitor data harvest and transformation
 tasks.
 
+## [[Airflow's Interface|Airflow-menus]]
 
-## DAGs
+
+## [[DAGs|DAGs-main]]
 
 Data pipelines, consisting of multiple tasks, are defined in Airflow documents called DAGs.
 
@@ -14,6 +16,9 @@ SSDN maintains three main DAGs.
 1. []() - for testing new partner harvests
 2. []() - for testing new partner transforms
 3. []() - a full data pipeline
+
+
+## [[Understanding errors in Airflow|Airflow-errors]]
 
 
 ## Dashboard Overview
