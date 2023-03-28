@@ -11,11 +11,12 @@ tasks.
 
 Data pipelines, consisting of multiple tasks, are defined in Airflow documents called DAGs.
 
-SSDN maintains three main DAGs.
+SSDN maintains four main DAGs.
 
-1. []() - for testing new partner harvests
-2. []() - for testing new partner transforms
-3. []() - a full data pipeline
+1. [`ssdn_single_harvest`]() - for testing new partner harvests
+2. [`ssdn_single_transform`]() - for testing new partner transforms
+3. [`ssdn_dynamic_harvest`]() - a full data pipeline
+4. [`submit_to_dpla`]() - a DAG for depositing submissions in SSDN's s3 bucket
 
 
 ## [[Understanding errors in Airflow|Airflow-errors]]
